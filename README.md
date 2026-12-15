@@ -23,7 +23,7 @@ CNN baselines.
 - Attention modules gave no reliable gain on the pretrained ResNet50.
 
 ## Model weights
-Download link: (paste your Release or Google Drive link here)
+Download link: https://drive.google.com/file/d/19nWWa6UUNn79g3ZXcpaZi-NKV5fhitcy/view?usp=sharing
 
 ## How to run
 Open the notebooks in Google Colab, mount Google Drive, and run the cells in order.
